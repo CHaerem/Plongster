@@ -1,7 +1,7 @@
 // Plongster Service Worker
 // Caches app shell for offline/installable PWA experience
 
-const CACHE_VERSION = 'plongster-c5d528c';
+const CACHE_VERSION = 'plongster-5feb11c';
 
 // App shell — files needed for the app to work
 const APP_SHELL = [
